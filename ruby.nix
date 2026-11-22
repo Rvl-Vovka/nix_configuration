@@ -9,10 +9,7 @@ let
   dolphin = pkgs.kdePackages.dolphin;
   gwenview = pkgs.kdePackages.gwenview;
   pixie-sddm = inputs.pixie-sddm.packages.${pkgs.stdenv.hostPlatform.system}.pixie-sddm;
-  python = (pkgs.python315.withPackages (pythonPackages: with pythonPackages; [
-        dbus-python
-        pygobject3
-      ]));
+  python = (pkgs.python315.withPackages (pythonPackages: with pythonPackages; [ dbus-python pygobject3 ]));
   qt6ct-kde = (pkgs.kdePackages.qt6ct.overrideAttrs (oldAttrs: { patches = (oldAttrs.patches or [ ]) ++ [ ./programs/qt6ct-kde/qt6ct-kde.patch ]; name = "qt6ct-kde";}));
   skanlite = pkgs.kdePackages.skanlite;
 in
@@ -114,8 +111,6 @@ in
       };
       autoLogin.user = "vlryz"; # Disable prompting for password on boot
     };
-
-    keyd.enable = true;
 
     udisks2.enable = true;
 
