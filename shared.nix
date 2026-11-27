@@ -7,7 +7,7 @@
 let
   # whisper-cpp-cuda = (pkgs.whisper-cpp.override{cudaSupport = true;}); # takes ~2 hours to build, will install when I need to
   bottles-native = (pkgs.bottles.override{removeWarningPopup = true;});
-  cowsay-more-cows = pkgs.cowsay.overrideAttrs (prev: { cows = ./configs/cowsay/cows; postInstall = prev.postInstall + "mkdir -p $out/share/cowsay/cows; cp $cows/* $out/share/cowsay/cows/"; });
+  cowsay-more-cows = pkgs.cowsay.overrideAttrs (prev: { cows = ./configs/cowsay/cows; postInstall = (prev.postInstall or "") + "mkdir -p $out/share/cowsay/cows; cp $cows/* $out/share/cowsay/cows/"; });
   floorp-private = pkgs.writeShellScriptBin "floorp-private" "exec ${pkgs.floorp-bin}/bin/floorp --private-window \"$@\"";
   handwrite = pkgs.callPackage ./fonts/fonts.nix {};
   kalgebra = pkgs.kdePackages.kalgebra;
@@ -15,7 +15,7 @@ let
   kolourpaint = pkgs.kdePackages.kolourpaint;
   thorium = inputs.thorium.packages.${pkgs.stdenv.hostPlatform.system}.thorium-avx2;
   trid = pkgs.callPackage ./programs/trid.nix { inherit inputs; };
-  wps = (pkgs.wpsoffice-cn.overrideAttrs (oldAttrs: { postInstall = (oldAttrs.postInstall or "") + "rm $out/opt/kingsoft/wps-office/office6/wpscloudsvr"]; }));
+  wps = (pkgs.wpsoffice-cn.overrideAttrs (prev: { postInstall = (prev.postInstall or "") + "rm $out/opt/kingsoft/wps-office/office6/wpscloudsvr"; }));
   xxd = pkgs.unixtools.xxd;
 in
 
