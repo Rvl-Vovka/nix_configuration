@@ -15,6 +15,7 @@ let
   kolourpaint = pkgs.kdePackages.kolourpaint;
   thorium = inputs.thorium.packages.${pkgs.stdenv.hostPlatform.system}.thorium-avx2;
   trid = pkgs.callPackage ./programs/trid.nix { inherit inputs; };
+  wps = (pkgs.wpsoffice-cn.overrideAttrs (oldAttrs: { postInstall = (oldAttrs.postInstall or "") + "rm $out/opt/kingsoft/wps-office/office6/wpscloudsvr"]; }));
   xxd = pkgs.unixtools.xxd;
 in
 
@@ -195,7 +196,7 @@ in
       unzip
       wget
       wl-clipboard
-      wpsoffice-cn
+      wps
       xxd
       yt-dlp
     ];
