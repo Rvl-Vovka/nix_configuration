@@ -20,20 +20,6 @@ in
   };
 
   hardware = {
-    # Enable bluetooth
-    bluetooth = {
-      enable = true;
-      settings = {
-        General = {
-          Enable = "Source,Sink,Media,Socket";
-          Experimental = true; # Shows battery charge on supported adapters
-          FastConnectable = true; # Faster connections, higher power consumption
-        };
-        Policy = {
-          AutoEnable = true; # Enable all controllers when found
-        };
-      };
-    };
     nvidia = {
       # Fine-grained power management. Turns off GPU when not in use
       powerManagement.finegrained = true;

@@ -41,11 +41,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795777054,
-        "narHash": "sha256-BPDy7P1/vMbP5HKsuKxwM91ZR7JotM9O5gq2v5coSL0=",
+        "lastModified": 1795832031,
+        "narHash": "sha256-JaAdyYVeNwsuZ+i8PKDB5hN92aEqD5OxvmBiHr3V8gQ=",
         "owner": "wamserma",
         "repo": "flake-programs-sqlite",
-        "rev": "10135a641efa61d778cfdf1547b065427b6e2479",
+        "rev": "0835f891b19616d8cca20bade7c0965de79de536",
         "type": "github"
       },
       "original": {
@@ -79,11 +79,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795748630,
-        "narHash": "sha256-J1iQ1QMnkFwZFXnlPt2t3Qx7TsGjw08/0L3QMqNt+Wg=",
+        "lastModified": 1795827905,
+        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "54f903fdaaf5d5720ed36706fe75332af69eb793",
+        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
         "type": "github"
       },
       "original": {
@@ -99,11 +99,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795741760,
-        "narHash": "sha256-HlnL2pmxTSz/ql/1AGsHhiP5Rdj26QSsI4kcm6BxAMw=",
+        "lastModified": 1795826707,
+        "narHash": "sha256-Vp8DehfkzNRa+zOL7qU5y+M8FpTdS/k60br1vggwf24=",
         "owner": "xddxdd",
         "repo": "nix-cachyos-kernel",
-        "rev": "2294a3b7da84c589792b586e66d9989400977977",
+        "rev": "a7007e69122c80d09252224b19cc5ad466627217",
         "type": "github"
       },
       "original": {
@@ -115,11 +115,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795713569,
-        "narHash": "sha256-I0H06mgyqmKSDgT38iT09G4O5tmnCRiYhhQNNNgONg0=",
+        "lastModified": 1795806733,
+        "narHash": "sha256-ZkGdjCTaVJ1e8rt0N4dB8COgnM8xeJ2mffBdWHY7ccc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "171cb8d3b7fb1dfee5d7d4e11db06bd42201653f",
+        "rev": "0c08d75a1e6735054cfad1a121a4a7083dfe9034",
         "type": "github"
       },
       "original": {
@@ -243,11 +243,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1795727335,
-        "narHash": "sha256-96+WzqGgnnx+MkNteS+/gAsIhea4dPprCmE2WCtG2tk=",
+        "lastModified": 1795813079,
+        "narHash": "sha256-dxiPg8QaObMtb2ny+necTpWPLKAoIjywU4DycrFv1os=",
         "owner": "Rishabh5321",
         "repo": "custom-packages-flake",
-        "rev": "59f865ddf4b4d2fa54e04b24799ba9511208fe7d",
+        "rev": "904209b899ca3040bdf23d07a9021b639d4002c2",
         "type": "github"
       },
       "original": {
@@ -272,8 +272,8 @@
     "triddefs": {
       "flake": false,
       "locked": {
-        "lastModified": 1795645754,
-        "narHash": "sha256-i07J+FKpUnUEGqBqZ+khzgc2Fz1Tve44yIUNF1uPQyo=",
+        "lastModified": 1795814894,
+        "narHash": "sha256-9cajAFs2JQ7DwNwmq2lxMNROI10zNh8iSZ1MDI7EHqI=",
         "type": "tarball",
         "url": "http://mark0.net/download/triddefs.zip"
       },
