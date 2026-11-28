@@ -58,7 +58,7 @@ in
         };
         # Policy = {
         #   AutoEnable = true; # Enable all controllers when found
-        };
+        # };
       };
     };
 
