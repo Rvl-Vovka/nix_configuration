@@ -85,10 +85,12 @@
             p.tree-sitter-nix
             p.tree-sitter-powershell
             p.tree-sitter-python
+            p.tree-sitter-rasi
             p.tree-sitter-regex
             p.tree-sitter-scss
             p.tree-sitter-vim
             p.tree-sitter-yuck
+            p.tree-sitter-zsh
           ]));
           config = builtins.readFile ./configs/nvim/plugin/treesitter.lua;
           type = "lua";
