@@ -87,7 +87,7 @@ in
     printing = {
       enable = true;
       drivers = [ pkgs.hplipWithPlugin ];
-    }
+    };
 
     sunshine = {
       enable = true;
