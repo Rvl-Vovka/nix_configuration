@@ -84,6 +84,11 @@ in
       autoLogin.user = "vlryz"; # Disable prompting for password on boot
     };
 
+    printing = {
+      enable = true;
+      drivers = [ pkgs.hplipWithPlugin ];
+    }
+
     sunshine = {
       enable = true;
       openFirewall = true;
