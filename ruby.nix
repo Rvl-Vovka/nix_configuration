@@ -91,11 +91,6 @@ in
   };
   # List services that you want to enable:
   services = {
-    printing = {
-      enable = true;
-      drivers = [ pkgs.hplipWithPlugin ];
-    };
-
     # Enable sddm
     displayManager = {
       sddm = {
