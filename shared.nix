@@ -157,7 +157,6 @@ in
       # whisper-cpp-cuda
       alsa-utils
       android-tools
-      antigravity-cli
       audacity
       bc
       bottles-native

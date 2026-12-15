@@ -11,7 +11,6 @@ let
   pixie-sddm = inputs.pixie-sddm.packages.${pkgs.stdenv.hostPlatform.system}.pixie-sddm;
   python = (pkgs.python315.withPackages (pythonPackages: with pythonPackages; [ dbus-python pygobject3 ]));
   qt6ct-kde = (pkgs.kdePackages.qt6ct.overrideAttrs (oldAttrs: { patches = (oldAttrs.patches or [ ]) ++ [ ./programs/qt6ct-kde/qt6ct-kde.patch ]; name = "qt6ct-kde";}));
-  skanlite = pkgs.kdePackages.skanlite;
 in
 
 {
@@ -73,7 +72,6 @@ in
       python
       qt6ct-kde
       rofi
-      simple-scan
       waybar
       xwayland-satellite
     ];
