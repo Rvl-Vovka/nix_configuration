@@ -75,6 +75,7 @@ in
       pixie-sddm
       python
       qt6ct-kde
+      razergenie
       rofi
       waybar
       xwayland-satellite
