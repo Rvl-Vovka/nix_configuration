@@ -48,6 +48,10 @@ in
     kernelParams = [ "quiet" ];
   };
 
+  hardware = {
+    openrazer.enable = true;
+  };
+
   home-manager = {
     extraSpecialArgs = { inherit inputs; };
     users = {
