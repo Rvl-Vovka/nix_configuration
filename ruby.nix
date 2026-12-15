@@ -104,9 +104,21 @@ in
       };
       autoLogin.user = "vlryz"; # Disable prompting for password on boot
     };
-
+    keyd = {
+      enable = true;
+      keyboards = {
+        default = {
+          ids = [ "*" ];
+          settings = {
+            main = {
+              capslock = "backspace";
+              compose = "rightmeta";
+            };
+          };
+        };
+      };
+    };
     udisks2.enable = true;
-
     xserver.videoDrivers = [ "nvidia" ]; # Load nvidia driver for Xorg and Wayland
   };
 
