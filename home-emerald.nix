@@ -5,7 +5,9 @@
     ./home-shared.nix
   ];
 
-  xdg.configFile = {
-    "kitty".source = ./configs/kitty-emerald;
+  home = {
+    file = {
+      ".config/kitty".source = ./configs/kitty-emerald;
+    };
   };
 }
