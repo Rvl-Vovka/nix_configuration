@@ -11,6 +11,7 @@
     thorium.url = "github:Rishabh5321/custom-packages-flake";
     trid = { url = "https://mark0.net/download/trid.zip"; flake = false; };
     triddefs = { url = "http://mark0.net/download/triddefs.zip"; flake = false; };
+    floorp = { url = "github:takilazy/floorp-nix"; inputs.nixpkgs.follows = "nixpkgs"; };
     pixie-sddm.url = "github:xCaptaiN09/pixie-sddm";
   };
 

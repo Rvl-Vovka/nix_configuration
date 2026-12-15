@@ -146,6 +146,7 @@ in
     config.allowUnfree = true;
     overlays = [
       inputs.nix-cachyos-kernel.overlays.pinned # Required for CachyOS kernel
+      inputs.floorp.overlays.default # restores floorp that was removed in nixos
     ];
   };
 
