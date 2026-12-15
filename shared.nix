@@ -17,6 +17,7 @@ let
   trid = pkgs.callPackage ./programs/trid.nix { inherit inputs; };
   wps = (pkgs.wpsoffice-cn.overrideAttrs (prev: { postInstall = (prev.postInstall or "") + "rm $out/opt/kingsoft/wps-office/office6/wpscloudsvr"; }));
   xxd = pkgs.unixtools.xxd;
+  qalc = pkgs.libqalculate;
 in
 
 {
@@ -177,6 +178,7 @@ in
       fortune
       fzf
       gcc
+      htop
       imagemagick
       kalgebra
       kcalc
@@ -202,6 +204,7 @@ in
       sl
       strawberry
       superfile
+      qalc
       tealdeer
       thorium
       toilet
