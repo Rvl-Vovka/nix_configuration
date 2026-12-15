@@ -14,7 +14,7 @@ in
       QT_STYLE_OVERRIDE = null;
     };
     file = {
-      # ".config/rofi".source = ./configs/rofi;
+      ".config/rofi".source = ./configs/rofi;
       ".config/kitty".source = ./configs/kitty-ruby;
     };
   };
@@ -24,6 +24,7 @@ in
       enable = true;
       plugins = with pkgs; [
         rofi-calc
+        rofi-emoji
       ];
     };
   };
