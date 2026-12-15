@@ -9,24 +9,22 @@ in
     ./home-shared.nix
   ];
 
-  gtk = {
-    enable = true;
-    theme = {
-      name = "Breeze-Dark";
-      package = pkgs.kdePackages.breeze-gtk;
+  home = {
+    sessionVariables = {
+      QT_STYLE_OVERRIDE = null;
     };
-    iconTheme = {
-      name = "breeze-dark";
-      package = pkgs.kdePackages.breeze-icons;
-    };
-    gtk3 = {
-      extraConfig.gtk-application-prefer-dark-theme = true;
+    file = {
+      ".config/rofi".source = ./configs/rofi;
+      ".config/kitty".source = ./configs/kitty-ruby;
     };
   };
 
-  dconf.settings = {
-    "org/gnome/desktop/interface" = {
-      color-scheme = "prefer-dark";
+  programs = {
+    rofi = {
+      enable = true;
+      plugins = with pkgs; [
+        rofi-calc
+      ];
     };
   };
 
@@ -47,11 +45,24 @@ in
     };
   };
 
-  home.sessionVariables = {
-    QT_STYLE_OVERRIDE = null;
+  gtk = {
+    enable = true;
+    theme = {
+      name = "Breeze-Dark";
+      package = pkgs.kdePackages.breeze-gtk;
+    };
+    iconTheme = {
+      name = "breeze-dark";
+      package = pkgs.kdePackages.breeze-icons;
+    };
+    gtk3 = {
+      extraConfig.gtk-application-prefer-dark-theme = true;
+    };
   };
 
-  xdg.configFile = {
-    "kitty".source = ./configs/kitty-ruby;
+  dconf.settings = {
+    "org/gnome/desktop/interface" = {
+      color-scheme = "prefer-dark";
+    };
   };
 }

@@ -1,0 +1,8 @@
+@theme "theme-main.rasi"
+configuration {
+    display-drun: "Run an application:";
+    show-icons: true;
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
