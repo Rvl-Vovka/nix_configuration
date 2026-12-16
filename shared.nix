@@ -133,7 +133,6 @@ in
       enableVirtualCamera = true;
       plugins = with pkgs.obs-studio-plugins; [
         obs-backgroundremoval
-        droidcam-obs
       ];
     };
     tmux.enable = true;
@@ -204,6 +203,7 @@ in
       rust-stakeholder
       sl
       strawberry
+      strcpy
       superfile
       qalc
       tealdeer
