@@ -203,7 +203,7 @@ in
       rust-stakeholder
       sl
       strawberry
-      strcpy
+      scrcpy
       superfile
       qalc
       tealdeer
