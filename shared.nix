@@ -41,10 +41,11 @@ in
 
     # Use custom cachyos kernel
     kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto-x86_64-v3;
-    kernelModules = [ "kvm-amd" "kvm-intel" ];
+    kernelModules = [ "kvm-amd" "kvm-intel" "v4l2loopback" ];
     kernel.sysctl = {
       "kernel.yama.ptrace_scope" = 0; # Needed for PINCE
     };
+    extraModulePackages = [ config.boot.kernelPackages.v4l2loopback ];
     extraModprobeConfig = ''
       options v4l2loopback devices=2 video_nr=0,1 card_label="Virtual Camera,OBS Cam" exclusive_caps=1
     '';
@@ -133,7 +134,7 @@ in
     neovim.enable = true;
     obs-studio = {
       enable = true;
-      enableVirtualCamera = true;
+      # enableVirtualCamera = true;
       plugins = with pkgs.obs-studio-plugins; [
         obs-backgroundremoval
       ];
