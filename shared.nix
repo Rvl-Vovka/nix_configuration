@@ -46,7 +46,7 @@ in
       "kernel.yama.ptrace_scope" = 0; # Needed for PINCE
     };
     extraModprobeConfig = ''
-      options v4l2loopback exclusive_caps=1 card_label="Virtual Webcam"
+      options v4l2loopback devices=2 video_nr=0,1 card_label="Virtual Camera,OBS Cam" exclusive_caps=1
     '';
   };
 
