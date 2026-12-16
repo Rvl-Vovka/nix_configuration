@@ -133,6 +133,7 @@ in
       enableVirtualCamera = true;
       plugins = with pkgs.obs-studio-plugins; [
         obs-backgroundremoval
+        droidcam-obs
       ];
     };
     tmux.enable = true;
