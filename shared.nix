@@ -45,6 +45,9 @@ in
     kernel.sysctl = {
       "kernel.yama.ptrace_scope" = 0; # Needed for PINCE
     };
+    extraModprobeConfig = ''
+      options v4l2loopback exclusive_caps=1 card_label="Virtual Webcam"
+    '';
   };
 
   hardware = {
