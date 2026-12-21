@@ -41,11 +41,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797855638,
-        "narHash": "sha256-vlSeLVDs9C4z8f8BgBRK3pH/UEqS01NCrvDVrEWm5JQ=",
+        "lastModified": 1797874264,
+        "narHash": "sha256-b6Ve64EPa0DY+7d2u4NQC89cdwlgnTTIGNCat1aC3z4=",
         "owner": "wamserma",
         "repo": "flake-programs-sqlite",
-        "rev": "547c23ec2515c2c4ecc094e3e1f8ad98b140ee61",
+        "rev": "6baa6a475df0b2411bc10075d19b7a02b48c48fd",
         "type": "github"
       },
       "original": {

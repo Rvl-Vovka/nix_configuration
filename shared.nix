@@ -131,7 +131,10 @@ in
     };
     git.enable = true;
     kdeconnect.enable = true;
-    neovim.enable = true;
+    neovim = {
+      enable = true;
+      defaultEditor = true;
+    };
     obs-studio = {
       enable = true;
       # enableVirtualCamera = true;
@@ -228,7 +231,6 @@ in
     variables = {
       BROWSER = "${floorp-private}/bin/floorp-private";
       DEFAULT_BROWSER = "${floorp-private}/bin/floorp-private";
-      EDITOR = "nvim";
       NIX_AUTO_RUN = 1;
       NIX_AUTO_RUN_INTERACTIVE = 1;
       PROMPT_EOL_MARK = "";
@@ -355,16 +357,4 @@ in
       trusted-public-keys = [ "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ=" ];
     };
   };
-
-  #system.autoUpgrade = {
-  #  enable = true;
-  #  flake = "/etc/nixos/flake.nix";
-  #  flags = [
-  #    "--print-build-logs"
-  #    "--commit-lock-file"  # Automatically commits updated flake.lock
-  #  ];
-  #  dates = "02:00";
-  #  randomizedDelaySec = "45min";
-  #  allowReboot = false;
-  #};
 }

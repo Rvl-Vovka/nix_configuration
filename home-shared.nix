@@ -18,6 +18,7 @@
     file = {
       ".config/powershell/Microsoft.PowerShell_profile.ps1".source = ./configs/powershell/Microsoft.PowerShell_profile.ps1;
       ".config/fastfetch".source = ./configs/fastfetch;
+      ".config/bat".source = ./configs/bat;
       ".config/bc/bcrc".source = ./configs/bcrc;
       ".wgetrc".source = ./configs/wgetrc;
     };
