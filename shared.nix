@@ -47,7 +47,7 @@ in
     };
     extraModulePackages = with pkgs.cachyosKernels.linuxPackages-cachyos-bore-lto-x86_64-v3; [ v4l2loopback ];
     extraModprobeConfig = ''
-      options v4l2loopback devices=2 video_nr=0,1 card_label="Virtual Camera,OBS Cam" exclusive_caps=1
+      options v4l2loopback devices=2 video_nr=0,999 card_label="OBS Cam,Universal Virtual Camera" exclusive_caps=1
     '';
   };
 
