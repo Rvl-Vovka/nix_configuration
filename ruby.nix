@@ -53,7 +53,7 @@ in
       enable = true;
       packages = {
         daemon = pkgs.openrazer-daemon;
-        kernel = pkgs.linuxPackages_latest.openrazer;
+        # kernel = pkgs.linuxPackages_latest.openrazer;
       };
     };
   };
