@@ -48,15 +48,9 @@ in
     kernelParams = [ "quiet" ];
   };
 
-  hardware = {
-    openrazer = {
-      enable = true;
-      packages = {
-        daemon = pkgs.openrazer-daemon;
-        # kernel = pkgs.linuxPackages_latest.openrazer;
-      };
-      users = [ "vlryz" ];
-    };
+  hardware.openrazer = {
+    enable = true;
+    users = [ "vlryz" ];
   };
 
   home-manager = {
