@@ -49,7 +49,13 @@ in
   };
 
   hardware = {
-    openrazer.enable = true;
+    openrazer = {
+      enable = true;
+      packages = {
+        daemon = pkgs.openrazer-daemon;
+        kernel = pkgs.linuxPackages.openrazer;
+      };
+    };
   };
 
   home-manager = {
@@ -73,9 +79,9 @@ in
       gwenview
       kid3-qt
       pixie-sddm
+      polychromatic
       python
       qt6ct-kde
-      razergenie
       rofi
       waybar
       xwayland-satellite
