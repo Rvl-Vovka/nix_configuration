@@ -11,6 +11,7 @@ let
   pixie-sddm = inputs.pixie-sddm.packages.${pkgs.stdenv.hostPlatform.system}.pixie-sddm;
   python = (pkgs.python315.withPackages (pythonPackages: with pythonPackages; [ dbus-python pygobject3 ]));
   qt6ct-kde = (pkgs.kdePackages.qt6ct.overrideAttrs (oldAttrs: { patches = (oldAttrs.patches or [ ]) ++ [ ./programs/qt6ct-kde/qt6ct-kde.patch ]; name = "qt6ct-kde";}));
+  image-formats = pkgs.kdePackages.kimageformats;
 in
 
 {
@@ -72,6 +73,7 @@ in
       dolphin
       eww
       gwenview
+      image-formats
       kid3-qt
       pixie-sddm
       polychromatic
