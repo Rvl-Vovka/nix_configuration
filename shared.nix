@@ -169,6 +169,7 @@ in
       bc
       bottles-native
       btop-cuda
+      cava
       cbonsai
       cmatrix
       cowsay-more-cows
@@ -179,6 +180,7 @@ in
       eza
       fastfetch
       fd
+      fetch
       ffmpeg-full
       figlet
       floorp-bin
